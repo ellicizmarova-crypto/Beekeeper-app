@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2b84b"><meta name="description" content="Gemeinsames digitales Bienenbuch für Elli und Nils">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <title>BeeKeeper – Unsere Bienenvölker</title>
+</head>
+<body>
+<header><div class="brand"><span class="bee">🐝</span><div><h1>BeeKeeper</h1><p>Unsere Bienenvölker</p></div></div><div id="connection" class="status">● Offline</div></header>
+<main>
+<section id="auth" class="panel">
+  <h2>Willkommen zurück!</h2><p class="muted">Meldet euch mit eurem gemeinsamen Konto an.</p>
+  <label>E-Mail<input id="email" type="email" autocomplete="username" placeholder="Eure E-Mail-Adresse"></label>
+  <label>Passwort<input id="password" type="password" autocomplete="current-password" placeholder="Euer Passwort"></label>
+  <button id="loginBtn" class="primary">Anmelden</button>
+  <button id="signupBtn" class="secondary">Gemeinsames Konto erstellen</button>
+  <p id="authMessage" class="message"></p>
+  <p class="tiny">Nach der ersten Anmeldung könnt ihr die App auch ohne Internet öffnen. Neue Einträge werden gespeichert und später synchronisiert.</p>
+</section>
+<section id="app" hidden>
+  <div class="toolbar"><div><h2>Unsere Völker</h2><p class="muted" id="syncText">Noch nicht synchronisiert</p></div><button id="syncBtn" class="secondary small">⟳ Sync</button></div>
+  <section class="panel add-colony"><h3>🐝 Neues Volk</h3><div class="inline"><input id="colonyName" placeholder="z. B. Volk 1"><button id="addColonyBtn" class="primary">Hinzufügen</button></div></section>
+  <div id="colonies" class="colony-list"></div>
+  <section class="panel" id="diaryPanel"><div class="toolbar"><h3>📖 Letzte Kontrollen</h3><span class="muted" id="countLabel">0 Einträge</span></div><div id="diary"></div></section>
+  <button id="logoutBtn" class="logout">Abmelden</button>
+</section>
+</main>
+<footer>🐝 Einfach gemeinsam Imkern · Elli &amp; Nils</footer>
+<script src="app.js" type="module"></script>
+</body></html>
